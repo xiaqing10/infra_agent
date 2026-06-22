@@ -1,0 +1,16 @@
+# LangGraph API
+.langgraph_api
+__pycache__/
+*.pyc
+*.pyo
+diagnose_logs/
+checkpoints.db
+.env
+run.sh
+*.db
+*.db-shm
+*.db-wal
+*.db
+*log
+run.err*
+frontend/node_modules

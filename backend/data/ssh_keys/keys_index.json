@@ -1,0 +1,20 @@
+[
+  {
+    "key_id": "8fbc51fd-a439-4372-96e8-d96cf1644657",
+    "key_name": "ai_agent_8fbc51fd",
+    "comment": "ai-agent-key",
+    "dest_os": "linux",
+    "host": "10.145.24.68",
+    "port": 22,
+    "username": "root",
+    "system_name": "mec_test",
+    "public_key": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEkFadZJ8QAu4gX0W8r8fCm6cBdlI6yuIB8luIPOKLj9 ai-agent-key",
+    "private_key_path": "/home/sy-cs/workspace/mec_agent_project/infra-agent/backend/data/ssh_keys/ai_agent_8fbc51fd",
+    "ssh_key_path": "/home/sy-cs/workspace/mec_agent_project/infra-agent/backend/data/ssh_keys/ai_agent_8fbc51fd",
+    "key_type": "ssh-ed25519",
+    "private_key_format": "openssh",
+    "setup_token": "qmjVIz1BV9SKnXdmT6V96kzycoGpPaxUjvEtPGQWuPM",
+    "destination_command": "mkdir -p ~/.ssh && chmod 700 ~/.ssh && printf \"%s\\n\" \"ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEkFadZJ8QAu4gX0W8r8fCm6cBdlI6yuIB8luIPOKLj9 ai-agent-key\" >> ~/.ssh/authorized_keys && chmod 600 ~/.ssh/authorized_keys",
+    "created_at": "2026-06-22T05:52:59.046806"
+  }
+]
